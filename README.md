@@ -21,7 +21,8 @@ Na bagagem profissional, trago mais de dois anos de atuação em ambiente corpor
 - **Dados e Infraestrutura:** PostgreSQL, Oracle, MySQL, SQL Server, Neo4j, Docker, AWS
 
 **Fora da tela**
-Componho miniaturas instrumentais, pinto em acrílico, auxilio no cultivo de uma pequena horta em casa e passo boa parte das horas vagas caminhando com meus três cães.
+**Fora da tela**
+Aprendendo a compor [aqui há mesmo algumas miniaturas instrumentais](https://ancientsillyscherzo.itch.io/), pinto em acrílico, auxilio no cultivo de uma pequena horta em casa e passo boa parte das horas vagas caminhando com meus três cães.
 
 **Contato**
 - **LinkedIn:** [linkedin.com/in/lenon-f-philippi-dev](https://www.linkedin.com/in/lenon-f-philippi-dev/)
