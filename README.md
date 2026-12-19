@@ -1,16 +1,28 @@
-## Bem vindo
+### Bem-vindo!
 
-Aqui tenho alguns forks interessantes e alguns projetos de estudo que venho desenvolvendo ao longo de minha trajetória como desenvolvedor.
+Olá, me chamo Lenon.
 
-Atualmente estou experimentando Angular, Spring Boot e RAGs (Retrieval-Augmented Generation) - mais especificamente, estou tentando montar um montador de RAGs a partir de documentos - começando com PDF.
+Sou desenvolvedor de software, formado em Análise e Desenvolvimento de Sistemas — com raízes anteriores em Engenharia Química e desenho mecânico (de onde herdei o gosto por normas claras, geometria e sistemas que se sustentam de pé).
 
-Também estou fazendo uma aplicação web/mobile que é um player, biblioteca e acumulador de informações - há uma série de tipos de informações relevantes para fãs de musica que é possível vincular nas diferentes entidades - faixas, albuns, artista, banda, etc...
-A aplicação também terá um motor de busca poderoso, sendo capaz de buscar relações entre diferentes dados musicais e organiza-los num formato de artigo, o que seria interessante mesmo para pesquisadores do campo.
+O centro das minhas atividades hoje reside na interseção entre **neurociências, ciências contemplativas e metodologias terapêuticas**: além de orientar meus estudos e minha rotina, no tempo livre desenho software voltado à aprendizagem ativa, autopercepção, acessibilidade cognitiva e pontes não dogmáticas entre práticas contemplativas e evidência científica.
 
-Além disso, gosto muito de ciências e arte em geral - ultimamente com maior foco em neurociências e música - seria legal qualquer atividade envolvendo esses tópicos, então se quiser conversar -> comentar -> convidar para algo: bora. 
+Na bagagem profissional, trago mais de dois anos de atuação em ambiente corporativo de tecnologia de grande porte, transitando entre desenvolvimento Full-Stack, qualidade de software (QA) e engenharia de dados — com entregas em evolução e migração de sistemas web (Angular 14 → 18), transição de suítes de testes (Jasmine → Jest), rotinas de QA em bases legadas e migração de pipelines de dados (SAS → AWS). Valorizo código limpo, arquitetura coesa, testes automatizados de verdade e soluções pragmáticas.
 
-## Contato
+**Projetos e frentes de estudo**
+- **Sinalia** ([repositório](https://github.com/len-onN/sinalia) · [deploy](https://sinaliadep.vercel.app/)) — aplicação web *local-first* de autopercepção longitudinal, autorregulação segura e comunicação cotidiana acessível (React, Zustand e Tailwind CSS), desenvolvida em formato de protótipo no hackathon Autismo Tech 2026.
+- **LearningFrame** ([repositório](https://github.com/len-onN/LearningFrame)) — ferramenta de estudo baseada em recordação ativa e repetição espaçada (Vue 3, TypeScript, Spring Boot, MySQL, Docker e testes E2E com Playwright).
+- **Pesquisa & produto (em desenvolvimento)** — arquitetura de plataforma não dogmática cruzando tradições contemplativas com literatura revisada por pares em neurociência e psicologia.
+- **Laboratório técnico** — modelagem em grafos (Neo4j), automações em Python, sistemas com agentes de IA e infraestrutura *self-hosted*.
 
-* [LinkedIn](https://www.linkedin.com/in/lenon-f-philippi-dev/)
-* [E-mail](mailto:lenonphilippi@gmail.com)
----
+**Stack principal**
+- **Front-end:** TypeScript, JavaScript, Angular, React, Vue 3, Tailwind CSS
+- **Back-end:** .NET / C#, Node.js, Nest.JS, Python, Java (Spring Boot)
+- **Qualidade e Testes:** Jest, Jasmine, Karma, xUnit, JUnit, Pytest, Playwright
+- **Dados e Infraestrutura:** PostgreSQL, Oracle, MySQL, SQL Server, Neo4j, Docker, AWS
+
+**Fora da tela**
+Componho miniaturas instrumentais, pinto em acrílico, auxilio no cultivo de uma pequena horta em casa e passo boa parte das horas vagas caminhando com meus três cães.
+
+**Contato**
+- **LinkedIn:** [linkedin.com/in/lenon-f-philippi-dev](https://www.linkedin.com/in/lenon-f-philippi-dev/)
+- **E-mail:** [lenonphilippi@gmail.com](mailto:lenonphilippi@gmail.com)
